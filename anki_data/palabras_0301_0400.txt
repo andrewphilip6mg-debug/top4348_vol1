@@ -4,6 +4,7 @@
 302A	face	She is very happy, so she has a big smile on her [...].	She is very happy, so she has a big smile on her face.	[Noun, 1 word] front part of the head, where the eyes and mouth are	cara / rostro
 302B	face	The problem is serious, but we must [...] it together.	The problem is serious, but we must face it together.	[Verb, 1 word] deal with a difficult situation or problem in a direct way	enfrentar / afrontar
 302C	face	The house is beautiful because the big windows [...] the park.	The house is beautiful because the big windows face the park.	[Verb, 1 word] have the front of a building looking toward a place	dar a / mirar hacia
+302D	face up to	He lost his job, so he must [...] the truth now.	He lost his job, so he must face up to the truth now.	[Phrasal Verb, 3 words] accept a difficult fact and deal with it	afrontar / asumir
 303A	anything	We are going to the store, so do you need [...]?	We are going to the store, so do you need anything?	[Pronoun, 1 word] a thing of any kind, used mostly in questions and offers	algo / cualquier cosa
 304A	create	He loves art, so he wants to [...] a new painting.	He loves art, so he wants to create a new painting.	[Verb, 1 word] make something new, like a painting, a song, or a plan	crear
 305A	public	The park is open to everyone because it is a [...] place.	The park is open to everyone because it is a public place.	[Adjective, 1 word] open for all people to use, enter, or see	público/a
@@ -15,9 +16,12 @@
 309A	read	I have a new book, so I want to [...] it tonight.	I have a new book, so I want to read it tonight.	[Verb, 1 word] look at written words and understand their meaning	leer
 310A	level	The game is very hard, so I cannot pass this [...].	The game is very hard, so I cannot pass this level.	[Noun, 1 word] one stage of a game or course that you must pass	nivel
 310B	level	The table is broken, so the surface is not [...] anymore.	The table is broken, so the surface is not level anymore.	[Adjective, 1 word] flat and even across the whole top surface of something	nivelado/a / plano/a
+310C	level	The noise [...] in this bar is too high for me.	The noise level in this bar is too high for me.	[Noun, 1 word] the amount or degree of something at a certain time	nivel / grado
 311A	allow	The landlord is very strict, so they do not [...] pets.	The landlord is very strict, so they do not allow pets.	[Verb, 1 word] give permission for people to do or have something	permitir / dejar
+311B	allow for	The trip takes an hour, so [...] extra time for traffic.	The trip takes an hour, so allow for extra time for traffic.	[Phrasal Verb, 2 words] include something when you make a plan or calculation	tener en cuenta / prever
 312A	add	The soup has no flavor, so you need to [...] some salt.	The soup has no flavor, so you need to add some salt.	[Verb, 1 word] put something new into a mix, dish, or group	agregar / añadir
 312B	add up	His story has many lies, so the facts do not [...].	His story has many lies, so the facts do not add up.	[Phrasal Verb, 2 words] seem true and logical when all the facts are checked	cuadrar / tener sentido
+312C	add up to	The three bills [...] more than I expected.	The three bills add up to more than I expected.	[Phrasal Verb, 3 words] have a total amount when everything is counted	sumar / ascender a
 313A	office	He works from Monday to Friday, so he goes to the [...] every day.	He works from Monday to Friday, so he goes to the office every day.	[Noun, 1 word] room or building where people do business work at desks	oficina
 314A	spend	I want a new car, so I need to [...] a lot of money.	I want a new car, so I need to spend a lot of money.	[Verb, 1 word] use money to pay for things you want or need	gastar
 314B	spend	My family is visiting, so I will [...] time with them.	My family is visiting, so I will spend time with them.	[Verb, 1 word] pass time doing an activity with other people	pasar (tiempo)
@@ -29,19 +33,26 @@
 319B	make sure	The stove is hot, so please [...] that you do not touch it.	The stove is hot, so please make sure that you do not touch it.	[Phrase, 2 words] check something carefully so you know it is true	asegurarse (de)
 320A	war	The two countries are fighting, so there is a terrible [...].	The two countries are fighting, so there is a terrible war.	[Noun, 1 word] fighting between countries or groups with guns and armies	guerra
 321A	history	I like old stories, so I read a lot about [...].	I like old stories, so I read a lot about history.	[Noun, 1 word] the study of things that happened in the past	historia
+321B	history	The doctor asked about his medical [...], so he told her about his past.	The doctor asked about his medical history, so he told her about his past.	[Noun, 1 word] a record of what happened to someone in the past	historial / antecedentes
 322A	party	Today is his birthday, so we are having a big [...].	Today is his birthday, so we are having a big party.	[Noun, 1 word] a happy social event with music, food, and friends	fiesta
 322B	party	They have different ideas, so they voted for a different political [...].	They have different ideas, so they voted for a different political party.	[Noun, 1 word] an organized group of people with the same political ideas	partido (político)
 323A	within	The storm is very strong, so please stay [...] the building.	The storm is very strong, so please stay within the building.	[Preposition, 1 word] inside the limits of a place, area, or building	dentro de
 324A	grow	The plant has a lot of water, so it will [...] fast.	The plant has a lot of water, so it will grow fast.	[Verb, 1 word] become bigger or taller over a period of time	crecer
 324B	grow up	He acts like a child, so he needs to [...].	He acts like a child, so he needs to grow up.	[Phrasal Verb, 2 words] change from being a child into an adult person	madurar / crecer
 324C	grow	We have a large garden, so we will [...] our own tomatoes.	We have a large garden, so we will grow our own tomatoes.	[Verb, 1 word] plant seeds and take care of plants for food	cultivar / sembrar
+324D	grow on	At first I hated this song, but it is starting to [...] me.	At first I hated this song, but it is starting to grow on me.	[Phrasal Verb, 2 words] become more likeable to someone as time passes	empezar a gustarle a uno
+324E	grow out of	These pants are too small because the child has [...] them.	These pants are too small because the child has grown out of them.	[Phrasal Verb, 3 words] become too big or too old for clothes or toys	quedarle pequeño/a
 325A	result	She studied a lot, so she got a good [...] on the test.	She studied a lot, so she got a good result on the test.	[Noun, 1 word] the final grade or score you get after a test	resultado
 325B	result	He did not study for the test, which will [...] in a bad grade.	He did not study for the test, which will result in a bad grade.	[Verb, 1 word] cause something to happen as a final effect	resultar / dar como resultado
+325C	as a result	He practiced every day and, [...], he won the race.	He practiced every day and, as a result, he won the race.	[Phrase, 3 words] used to show what happens because of something	como resultado
+325D	result from	The accident [...] a driver who was texting.	The accident resulted from a driver who was texting.	[Phrasal Verb, 2 words] happen because of something else that caused it	deberse a / provenir de
 326A	open	It is ten in the morning, so the store is [...] now.	It is ten in the morning, so the store is open now.	[Adjective, 1 word] ready for customers, with the doors unlocked	abierto/a
 326B	open	It is very hot in here, so I will [...] the window.	It is very hot in here, so I will open the window.	[Verb, 1 word] pull or push a window so the air comes in	abrir
+326C	open up	He never talks about his feelings, so it is hard for him to [...].	He never talks about his feelings, so it is hard for him to open up.	[Phrasal Verb, 2 words] start to talk honestly about your personal feelings	abrirse / expresarse
 327A	morning	I woke up early, so I saw the sun this [...].	I woke up early, so I saw the sun this morning.	[Noun, 1 word] the early part of the day, after the sun rises	mañana
 328A	walk	The park is near, so we can [...] there.	The park is near, so we can walk there.	[Verb, 1 word] move forward on your feet at a slow speed	caminar
 328B	walk	It is a beautiful day, so let's go for a [...].	It is a beautiful day, so let's go for a walk.	[Noun, 1 word] a short trip made on foot, often for pleasure	paseo / caminata
+328C	walk out on	He left without a word, so he decided to [...] his family.	He left without a word, so he decided to walk out on his family.	[Phrasal Verb, 3 words] leave a person or a job because you are unhappy	abandonar / marcharse de
 329A	reason	I am crying, but I do not know the [...].	I am crying, but I do not know the reason.	[Noun, 1 word] the cause or explanation for something that happens	razón / motivo
 329B	reason	He is very angry, so you cannot [...] with him right now.	He is very angry, so you cannot reason with him right now.	[Verb, 1 word] use logic and calm words to change someone's mind	razonar
 330A	low	The phone is about to die because the battery is very [...].	The phone is about to die because the battery is very low.	[Adjective, 1 word] close to the bottom or below the usual amount	bajo/a
@@ -73,8 +84,10 @@
 348A	foot	My right shoe is too small, so my [...] hurts.	My right shoe is too small, so my foot hurts.	[Noun, 1 word] the body part at the end of your leg	pie
 348B	foot	The ruler is exactly one [...] long.	The ruler is exactly one foot long.	[Noun, 1 word] a unit of length equal to twelve inches	pie (unidad de medida)
 348C	on foot	My bike is broken, so I have to go to school [...].	My bike is broken, so I have to go to school on foot.	[Phrase, 2 words] traveling from one place to another by using your legs	a pie / caminando
+348D	get off on the wrong foot	Our first meeting went badly, so we [...] together.	Our first meeting went badly, so we got off on the wrong foot together.	[Idiom, 6 words] begin a relationship or project badly and create tension	empezar con mal pie
 349A	second	This is very fast, so it will only take one [...].	This is very fast, so it will only take one second.	[Noun, 1 word] a very short unit of time, one sixtieth of a minute	segundo
 349B	second	He did not win first place, so he came in [...].	He did not win first place, so he came in second.	[Number, 1 word] the position right after the first one in a race	segundo/a
+349C	seconds	The cake was so good that I asked for a few [...].	The cake was so good that I asked for a few seconds.	[Noun - Plural, 1 word] extra servings of food that you ask for again	otra porción / repetición
 350A	boy	He is very young, so he is just a little [...].	He is very young, so he is just a little boy.	[Noun, 1 word] a young male child, or a male teenager	niño
 351A	maybe	[...] it will rain later, so take an umbrella.	Maybe it will rain later, so take an umbrella.	[Adverb, 1 word] used to say that something is possible or likely	tal vez / quizás
 352A	toward	She walked [...] the open door.	She walked toward the open door.	[Preposition, 1 word] in the direction of a place or person	hacia
@@ -88,6 +101,7 @@
 357B	love	They are very happy together because their [...] is real.	They are very happy together because their love is real.	[Noun, 1 word] a strong feeling of affection that you have for someone	amor
 358A	process	Making a cake takes time because it is a long [...].	Making a cake takes time because it is a long process.	[Noun, 1 word] a series of actions done to reach a result	proceso
 358B	process	The computer is very old, so it takes a long time to [...] the information.	The computer is very old, so it takes a long time to process the information.	[Verb, 1 word] handle information in a computer, or treat food	procesar
+358C	in the process of	The house is a mess because we are [...] moving.	The house is a mess because we are in the process of moving.	[Phrase, 4 words] during the time when an action is happening	en proceso de
 359A	music	I want to dance, so please play some happy [...].	I want to dance, so please play some happy music.	[Noun, 1 word] organized sounds made with voices or musical instruments	música
 360A	including	All my friends came to the party, [...] John.	All my friends came to the party, including John.	[Preposition, 1 word] used to add a person or thing to a group	incluyendo / incluso
 361A	consider	The car is very expensive, so I need to [...] my options before buying.	The car is very expensive, so I need to consider my options before buying.	[Verb, 1 word] think about something carefully before you decide	considerar / tener en cuenta
@@ -100,34 +114,48 @@
 366B	human	The brain is very complex, so the [...] body is amazing.	The brain is very complex, so the human body is amazing.	[Adjective, 1 word] belonging to people, their bodies, or their nature	humano/a
 367A	wait	The doctor is busy, so you need to [...] in the hall.	The doctor is busy, so you need to wait in the hall.	[Verb, 1 word] stay in one place until something happens	esperar
 367B	wait	The line is very long, so it will be a long [...].	The line is very long, so it will be a long wait.	[Noun, 1 word] a period of time spent before something starts	espera
+367C	wait up	I will be home late, so please do not [...] for me.	I will be home late, so please do not wait up for me.	[Phrasal Verb, 2 words] stay awake at night until someone comes back home	esperar despierto/a
 368A	serve	The food is ready, so the waiter will [...] our table now.	The food is ready, so the waiter will serve our table now.	[Verb, 1 word] bring food or drinks to people at a table	servir
 368B	serve	The store is busy, so the worker needs to [...] the next customer.	The store is busy, so the worker needs to serve the next customer.	[Verb, 1 word] help a customer in a store or business	atender
+368C	serve as	This small room will [...] our office this week.	This small room will serve as our office this week.	[Phrasal Verb, 2 words] be used for a purpose or a job	servir de / funcionar como
+368D	it serves you right	You never studied, so [...] that you failed the test.	You never studied, so it serves you right that you failed the test.	[Idiom - Informal, 4 words] used to say someone deserves a bad result	te lo mereces / bien merecido
 369A	market	I need fresh vegetables, so I will go to the local [...].	I need fresh vegetables, so I will go to the local market.	[Noun, 1 word] a place where people sell food and other goods	mercado
 369B	market	They want to sell more phones, so they will [...] them to teenagers.	They want to sell more phones, so they will market them to teenagers.	[Verb, 1 word] advertise a product so people want to buy it	comercializar / promocionar
+369C	on the market	Their old house is [...]; they want to sell it.	Their old house is on the market; they want to sell it.	[Phrase, 3 words] available for people to buy, as a house or car	en venta
+369D	market	There is no [...] for such expensive phones in this town.	There is no market for such expensive phones in this town.	[Noun, 1 word] the number of people who want to buy a product	mercado / demanda
 370A	die	The plant has no water, so it will dry up and [...].	The plant has no water, so it will dry up and die.	[Verb, 1 word] reach the end of life and stop breathing	morir / morirse
 370B	dying for	I am very thirsty, so I am [...] a cold glass of water.	I am very thirsty, so I am dying for a cold glass of water.	[Phrase, 2 words] wanting something very much, like a cold drink	morirse de ganas de
+370C	die down	The music was very loud, but it slowly began to [...].	The music was very loud, but it slowly began to die down.	[Phrasal Verb, 2 words] become quieter or weaker after a period of time	calmarse / bajar
+370D	die out	Many old languages are starting to [...] because few people speak them.	Many old languages are starting to die out because few people speak them.	[Phrasal Verb, 2 words] disappear completely over time, like a species or a language	extinguirse / desaparecer
 371A	send	I wrote a letter to my mom, so I will [...] it by mail today.	I wrote a letter to my mom, so I will send it by mail today.	[Verb, 1 word] make a letter or package go to a place	enviar / mandar
 372A	expect	He studied a lot, so we [...] him to pass the final test.	He studied a lot, so we expect him to pass the final test.	[Verb, 1 word] think that something will happen in the future	esperar / suponer
 372B	expect	Her stomach is getting big because she is [...] a new baby.	Her stomach is getting big because she is expecting a new baby.	[Verb, 1 word] be pregnant, with a baby growing inside	estar esperando (un bebé)
 373A	make sense	The story is crazy, so it does not [...] at all.	The story is crazy, so it does not make sense at all.	[Phrase, 2 words] have logic and clear meaning that people understand	tener sentido
 373B	sense of smell	Dogs have a very good nose, so they have a strong [...].	Dogs have a very good nose, so they have a strong sense of smell.	[Phrase, 3 words] the ability of the nose to notice smells	olfato / sentido del olfato
 373C	sense	She did not say anything, but I could [...] that she was angry.	She did not say anything, but I could sense that she was angry.	[Verb, 1 word] notice something by feeling it, even when hidden	sentir / percibir
+373E	sense of humor	She laughs at everything because she has a great [...].	She laughs at everything because she has a great sense of humor.	[Phrase, 3 words] the ability to laugh at funny things and make jokes	sentido del humor
 374A	build	They bought new wood, so they will [...] a small house.	They bought new wood, so they will build a small house.	[Verb, 1 word] make a house or structure by putting parts together	construir
+374B	build up	He saved a little money every month to [...] his savings.	He saved a little money every month to build up his savings.	[Phrasal Verb, 2 words] increase something slowly by adding more and more	acumular / reforzar
 375A	stay	It is raining outside, so we should [...] inside the house.	It is raining outside, so we should stay inside the house.	[Verb, 1 word] remain in one place for a period of time	quedarse / permanecer
 375B	stay	The hotel is beautiful, so I hope you enjoy your [...].	The hotel is beautiful, so I hope you enjoy your stay.	[Noun, 1 word] the time you spend sleeping at a hotel	estadía / estancia
+375C	stay up	The movie ends very late, so we will [...] tonight.	The movie ends very late, so we will stay up tonight.	[Phrasal Verb, 2 words] remain awake later than your usual bedtime at night	quedarse despierto/a / trasnochar
 376A	fall	The floor is wet and slippery, so be careful not to [...].	The floor is wet and slippery, so be careful not to fall.	[Verb, 1 word] drop down to the ground by accident	caer / caerse
 376B	fall	The leaves turn brown and drop from the trees in the [...].	The leaves turn brown and drop from the trees in the fall.	[Noun, 1 word] the season after summer, when leaves drop	otoño
 376C	fall asleep	I am very tired, so I want to go to bed and [...].	I am very tired, so I want to go to bed and fall asleep.	[Phrase, 2 words] go from being awake into a state of rest	quedarse dormido/a
 376D	fall in love	They are perfect for each other, so they will probably [...].	They are perfect for each other, so they will probably fall in love.	[Phrase, 3 words] begin to feel deep romantic feelings for someone	enamorarse
 376E	fall apart	My shoes are very old, so they are starting to [...].	My shoes are very old, so they are starting to fall apart.	[Phrasal Verb, 2 words] break into pieces and lose the original shape	deshacerse / desarmarse
+376F	fall behind	He missed two weeks of classes, so he started to [...] in math.	He missed two weeks of classes, so he started to fall behind in math.	[Phrasal Verb, 2 words] move slower than others and get to a lower position	atrasarse / quedarse atrás
+376G	fall for	The email looked real, so I [...] the trick completely.	The email looked real, so I fell for the trick completely.	[Phrasal Verb, 2 words] believe a lie or a trick because it seems real	creer / caer en la trampa
 377A	oh	[...], I see what you mean now.	Oh, I see what you mean now.	[Interjection, 1 word] a sound that shows surprise or new understanding	oh
 378A	nation	The country is very big, so it is a powerful [...].	The country is very big, so it is a powerful nation.	[Noun, 1 word] a country and all the people living there	nación
 379A	plan	We want to go on vacation, so we need a good [...].	We want to go on vacation, so we need a good plan.	[Noun, 1 word] a set of steps made to reach a goal	plan
 379B	plan	The trip is next week, so we must [...] our route now.	The trip is next week, so we must plan our route now.	[Verb, 1 word] decide the details of something before it happens	planear / planificar
+379C	plan on	We have no money, so we do not [...] a big trip this year.	We have no money, so we do not plan on a big trip this year.	[Phrasal Verb, 2 words] expect that you will do something in the future	tener previsto / contar con
 380A	cut	The paper is too big, so I will [...] it with scissors.	The paper is too big, so I will cut it with scissors.	[Verb, 1 word] divide paper or food using scissors or a knife	cortar
 380B	cut	I used a sharp knife, so now I have a small [...] on my finger.	I used a sharp knife, so now I have a small cut on my finger.	[Noun, 1 word] a small wound made by something sharp	corte
 380C	cut	We are spending too much money, so we need to [...] our costs.	We are spending too much money, so we need to cut our costs.	[Verb, 1 word] reduce the amount of money you use or need	reducir / recortar
 380D	cut off	I did not pay the water bill, so the company will [...] my water.	I did not pay the water bill, so the company will cut off my water.	[Phrasal Verb, 2 words] stop the supply of water, power, or gas	cortar (el suministro)
+380E	cut down on	The doctor told him to [...] sugar and fried food.	The doctor told him to cut down on sugar and fried food.	[Phrasal Verb, 3 words] reduce the amount you eat, drink, or use	reducir / disminuir
 381A	college	He finished high school, so he will go to [...] next year.	He finished high school, so he will go to college next year.	[Noun, 1 word] a school you go to after high school	universidad
 382A	interest	I like science, so I have a strong [...] in biology.	I like science, so I have a strong interest in biology.	[Noun, 1 word] a feeling of wanting to know more about something	interés
 382B	interest	I do not like sports, so soccer does not [...] me at all.	I do not like sports, so soccer does not interest me at all.	[Verb, 1 word] make someone want to know or learn more	interesar
@@ -140,23 +168,32 @@
 385A	someone	[...] is knocking at the door.	Someone is knocking at the door.	[Pronoun, 1 word] an unknown person in a group or place	alguien
 386A	experience	He worked there for ten years, so he has a lot of [...].	He worked there for ten years, so he has a lot of experience.	[Noun, 1 word] knowledge and skill gained from doing a job	experiencia
 386B	experience	The roller coaster is scary, so you will [...] a lot of fear.	The roller coaster is scary, so you will experience a lot of fear.	[Verb, 1 word] feel or live through an event or emotion	experimentar / sentir
+386C	experience	The trip was a strange [...]; I will never forget it.	The trip was a strange experience; I will never forget it.	[Noun, 1 word] something that happens to you and stays in your memory	experiencia / vivencia
 387A	behind	The cat is hiding [...] the couch.	The cat is hiding behind the couch.	[Preposition, 1 word] at the back of something, further away from view	detrás de
 388A	reach	The shelf is very high, so I cannot [...] the top book.	The shelf is very high, so I cannot reach the top book.	[Verb, 1 word] stretch your hand out to touch something	alcanzar
 388B	reach	We drove for hours, so we will finally [...] the city soon.	We drove for hours, so we will finally reach the city soon.	[Verb, 1 word] arrive at a place after a long trip	llegar a
+388C	reach out	She was new at school, so I decided to [...] to her.	She was new at school, so I decided to reach out to her.	[Phrasal Verb, 2 words] contact someone to offer help or ask for support	contactar / acercarse a
 389A	local	I live in this town, so I read the [...] newspaper.	I live in this town, so I read the local newspaper.	[Adjective, 1 word] relating to the area or town near you	local
 389B	local	He knows the best restaurants because he is a [...] in this town.	He knows the best restaurants because he is a local in this town.	[Noun, 1 word] a person who lives in this area	lugareño/a / residente
 390A	kill	The poison is dangerous, so it will [...] the bugs.	The poison is dangerous, so it will kill the bugs.	[Verb, 1 word] cause the end of life for a person or animal	matar
 390B	kill time	The train is late, so I will read a book to [...].	The train is late, so I will read a book to kill time.	[Phrase, 2 words] do something to pass the hours while you wait	matar el tiempo
+390C	kill	One bad review can [...] a new restaurant in a week.	One bad review can kill a new restaurant in a week.	[Verb, 1 word] destroy or end something good, like a plan or a business	arruinar / acabar con
+390D	killing me	My feet are [...] after walking all day in new shoes.	My feet are killing me after walking all day in new shoes.	[Idiom - Informal, 3 words] hurting a lot and making someone very uncomfortable	doler muchísimo
 391A	six	There are [...] red apples in the basket.	There are six red apples in the basket.	[Number, 1 word] the number that comes after five and before seven	seis
 392A	remain	Everyone left the room, but he decided to [...] there alone.	Everyone left the room, but he decided to remain there alone.	[Verb, 1 word] stay in the same place for a long time	permanecer / quedarse
 393A	effect	He ate too much sugar, so the [...] was a bad stomach ache.	He ate too much sugar, so the effect was a bad stomach ache.	[Noun, 1 word] the change that happens because of an action	efecto
+393B	take effect	The medicine is strong, so it will [...] in about ten minutes.	The medicine is strong, so it will take effect in about ten minutes.	[Phrase, 2 words] start to work or cause the planned result	hacer efecto
+393C	side effect	The pills work, but they have one bad [...]: you feel sleepy.	The pills work, but they have one bad side effect: you feel sleepy.	[Noun, 2 words] an extra result of a medicine, often unpleasant	efecto secundario
 394A	yeah	[...], that is totally right.	Yeah, that is totally right.	[Interjection, 1 word] a casual and friendly way to say yes	sí (informal)
 395A	suggest	I do not know what to eat, so what do you [...] we order?	I do not know what to eat, so what do you suggest we order?	[Verb, 1 word] give an idea for other people to consider	sugerir
 396A	class	The bell rang, so the students went into the math [...].	The bell rang, so the students went into the math class.	[Noun, 1 word] a group of students who learn together	clase
 396B	class	The flight is expensive, so we will travel in economy [...].	The flight is expensive, so we will travel in economy class.	[Noun, 1 word] a level of seats on a plane or train	clase (económica / turista)
+396C	class	In this country, money still decides your social [...].	In this country, money still decides your social class.	[Noun, 1 word] one of the social levels in a society, based on money	clase social
+396D	class	He has a lot of [...]; he always looks elegant and polite.	He has a lot of class; he always looks elegant and polite.	[Noun, 1 word] a natural elegance and good style in behavior	elegancia / distinción
 397A	control	The car is sliding on the ice, so he lost [...] of it.	The car is sliding on the ice, so he lost control of it.	[Noun, 1 word] the power to direct how something moves or works	control
 397B	control	The dog is running around the yard, so you must [...] him.	The dog is running around the yard, so you must control him.	[Verb, 1 word] direct or manage how someone or something acts	controlar
 397C	out of control	The fire is spreading fast, so it is completely [...].	The fire is spreading fast, so it is completely out of control.	[Phrase, 3 words] acting in a wild way that people are unable to manage	fuera de control
+397D	under control	The firefighters worked fast, so the fire is now [...].	The firefighters worked fast, so the fire is now under control.	[Phrase, 2 words] being managed well, with the danger fully gone	bajo control / controlado/a
 398A	raise	If you know the answer, you should [...] your hand.	If you know the answer, you should raise your hand.	[Verb, 1 word] lift your hand or an object to a higher place	levantar
 398B	raise	They love kids, so they want to [...] a big family together.	They love kids, so they want to raise a big family together.	[Verb, 1 word] bring up children and take care of them	criar
 398C	raise	He did a great job at work, so his boss gave him a pay [...].	He did a great job at work, so his boss gave him a pay raise.	[Noun, 1 word] an increase in the amount of money you earn	aumento (de sueldo)
@@ -164,4 +201,6 @@
 399A	care about	I love my old dog, so I really [...] him.	I love my old dog, so I really care about him.	[Phrase, 2 words] feel that someone or something matters to you	preocuparse por / querer
 399B	care	The baby is very sick, so she needs medical [...].	The baby is very sick, so she needs medical care.	[Noun, 1 word] attention given to keep someone healthy and safe	atención / cuidado
 399C	take care of	She is a nurse, so she has to [...] sick people.	She is a nurse, so she has to take care of sick people.	[Phrase, 3 words] look after a person or animal that needs help	cuidar de / hacerse cargo de
+399D	care for	My grandmother is sick, so I will [...] her at home.	My grandmother is sick, so I will care for her at home.	[Phrasal Verb, 2 words] look after someone who is old, sick, or young	cuidar de / atender
+399E	take care	[...], see you next week, and say hi to your mom.	Take care, see you next week, and say hi to your mom.	[Phrase, 2 words] a friendly way to say goodbye to someone	cuídate
 400A	perhaps	[...] we will go to the beach tomorrow.	Perhaps we will go to the beach tomorrow.	[Adverb, 1 word] used to say that something is possible or might happen	tal vez / quizás
